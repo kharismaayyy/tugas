@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form action="soal2Kharisma.php" method="post">
+    <fieldset>
+        <legend>Hitung Tabungan</legend>
+        <p>Bunga tabungan dihitung per bulan sesuai persentase yang Anda masukkan.</p>
+        <p>Biaya administrasi akan dipotong setiap bulan dari saldo tabungan.</p>
+        <p>Saldo akhir = (Saldo Awal + Bunga) - Biaya Administrasi</p>
+        <p>
+            <label for="saldo">Saldo Awal</label>
+            <input type="number" name="saldo" id="saldo" min="1" required>
+        </p>
+        <p>
+            <label for="bunga">Bunga per bulan</label>
+            <input type="number" name="bunga" id="bunga" min="1" required>
+        </p>
+        <p>
+            <label for="biayaadministrasi">Biaya Administrasi</label>
+            <input type="number" name="biayaadministrasi" id="biayaadministrasi" min="1" required>
+        </p>
+        <p>
+            <input type="submit" value="Hitung">
+        </p>
+    </fieldset>
+   </form>
+</body>
+</html>
